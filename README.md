@@ -18,7 +18,7 @@ A platform that runs and checks Go solutions. I set up the local Kubernetes clus
 Emails you about new releases. Emails go through a queue in PostgreSQL, so a mail server outage does not lose them.
 
 **[Sales Tax Engine](https://github.com/yanferens/wellnes_tax_engine)** · Go, PostGIS, Redis, FastAPI, Vue<br>
-Finds the county of an order by its coordinates and calculates the tax. The Go worker processes about 900 orders per second in a local run. Built with two teammates at the INT20H hackathon.
+Finds the county of an order by its coordinates and calculates the tax. The Go worker processes about 900 orders per second in a local run. Built in a team of four at the INT20H hackathon.
 
 ### Tools
 
