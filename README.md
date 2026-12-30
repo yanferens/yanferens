@@ -9,7 +9,7 @@ I like backend services where correctness matters: money, taxes, queues and data
 **[Pai](https://github.com/Pai-Garage)** · team lead, Go services<br>
 An investment portfolio tracker that calculates returns and Ukrainian taxes. I lead a team of seven and build the Go side: price alerts, market data with exchange rates of the National Bank, and the API gateway with Auth0.
 
-**[GoJudge](https://github.com/ITA-Internship/GoJudge)** · Go intern<br>
+**[GoJudge](https://github.com/ITA-Internship/GoJudge)** · software engineer intern at SoftServe<br>
 A platform that runs and checks Go solutions. I set up the local Kubernetes cluster with RabbitMQ and PostgreSQL, connected the browser code editor and work on role-based access control.
 
 ### My projects
